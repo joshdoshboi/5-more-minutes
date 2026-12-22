@@ -19,4 +19,4 @@ grant select, insert on scores to anon;
 ```
 
 3. In index.html, find `const DB_URL='',DB_KEY='';` and paste the project URL and publishable key between the quotes. Never use the secret key.
-4. Deploy again.
+4. Deploy again. 
