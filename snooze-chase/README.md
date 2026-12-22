@@ -13,7 +13,7 @@ create table scores (
   t int not null check (t between 0 and 3600)
 );
 alter table scores enable row level security;
-create policy "read" on scores for select to anon using (true);
+create policy "read" on scores for select to anon using (true); 
 create policy "add" on scores for insert to anon with check (true);
 grant select, insert on scores to anon;
 ```
