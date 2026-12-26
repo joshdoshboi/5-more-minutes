@@ -6,7 +6,8 @@ So in this game they all chase you while you try to stay asleep.
 
 Play it here: https://snooze-chase.vercel.app
 
-![screenshot](snooze-chase/og.png)
+<img width="1095" height="761" alt="image" src="https://github.com/user-attachments/assets/3f8440d3-4e58-4b4f-a079-436a66bff1f3" />
+
 
 ## How it works
 
