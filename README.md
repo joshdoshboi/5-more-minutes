@@ -11,6 +11,9 @@ Play it here: https://snooze-chase.vercel.app
 
 ## How it works
 
+<img width="1177" height="782" alt="image" src="https://github.com/user-attachments/assets/d04496fd-4ada-41fa-bca6-3f8adb6c109d" />
+
+
 Move with WASD, the arrow keys, or by dragging on your phone. Space (or a second finger) dashes. P or Esc pauses.
 
 Your sleep timer is always running down, so keep grabbing the Zs. Gold ones give you more time. There's also chai to speed you up, bombs for when the mob gets too close, and hearts if you're running low on lives. Lose all your hearts or run out of time and you wake up.
